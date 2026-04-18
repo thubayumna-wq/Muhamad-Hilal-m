@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Profesional - Profil Digital Saya</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress"></div>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">Portfolio</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Beranda</a></li>
+                <li><a href="#about" class="nav-link">Tentang</a></li>
+                <li><a href="#skills" class="nav-link">Keahlian</a></li>
+                <li><a href="#portfolio" class="nav-link">Portofolio</a></li>
+                <li><a href="#contact" class="nav-link">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Selamat Datang</h1>
+            <p class="hero-subtitle">Saya adalah seorang profesional kreatif dengan passion di bidang seni dan desain digital</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.querySelector('#portfolio').scrollIntoView({ behavior: 'smooth' })">
+                    Lihat Portofolio
+                </button>
+                <button class="btn btn-secondary" onclick="document.querySelector('#contact').scrollIntoView({ behavior: 'smooth' })">
+                    Hubungi Saya
+                </button>
+            </div>
+        </div>
+        <div class="hero-animation">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about reveal">
+        <div class="container">
+            <h2 class="section-title">Tentang Saya</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="about-intro">Halo! Saya adalah seorang seniman dan desainer dengan dedikasi tinggi dalam menciptakan karya visual yang menginspirasi.</p>
+                    
+                    <div class="info-grid">
+                        <div class="info-card fade-in">
+                            <i class="fas fa-graduation-cap"></i>
+                            <h3>Pendidikan</h3>
+                            <p>MA Assanusiyah</p>
+                        </div>
+                        <div class="info-card fade-in">
+                            <i class="fas fa-briefcase"></i>
+                            <h3>Pengalaman</h3>
+                            <p>Kerja di PT Buana Kaos</p>
+                        </div>
+                        <div class="info-card fade-in">
+                            <i class="fas fa-heart"></i>
+                            <h3>Hobi</h3>
+                            <p>Menggambar</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills reveal">
+        <div class="container">
+            <h2 class="section-title">Keahlian Saya</h2>
+            <div class="skills-grid">
+                <div class="skill-card skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h3>Sketsa Wajah</h3>
+                    <p>Kemampuan menggambar sketsa wajah dengan detail dan proposi yang akurat</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                    <span class="skill-percentage">90%</span>
+                </div>
+
+                <div class="skill-card skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-paintbrush"></i>
+                    </div>
+                    <h3>Mural & Kaligrafi</h3>
+                    <p>Spesialis dalam membuat mural indah dan karya kaligrafi yang artistik</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                    <span class="skill-percentage">85%</span>
+                </div>
+
+                <div class="skill-card skill-item">
+                    <div class="skill-icon">
+                        <i class="fas fa-pen-nib"></i>
+                    </div>
+                    <h3>Figma & CorelDraw</h3>
+                    <p>Mahir menggunakan software desain profesional untuk proyek digital dan print</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 88%"></div>
+                    </div>
+                    <span class="skill-percentage">88%</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio reveal">
+        <div class="container">
+            <h2 class="section-title">Portofolio Saya</h2>
+            
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">Semua</button>
+                <button class="filter-btn" data-filter="sketsa">Sketsa</button>
+                <button class="filter-btn" data-filter="mural">Mural</button>
+                <button class="filter-btn" data-filter="digital">Digital</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="sketsa">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Sketsa Wajah</h3>
+                            <p>Sketsa portrait dengan teknik grafit</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="mural">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Mural Kota</h3>
+                            <p>Mural besar di pusat kota</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Desain Figma</h3>
+                            <p>Desain interface modern</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="sketsa">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Sketsa Landscape</h3>
+                            <p>Pemandangan alam dengan detail tinggi</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="mural">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>Kaligrafi Islami</h3>
+                            <p>Karya kaligrafi modern kontemporer</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="digital">
+                    <div class="portfolio-card">
+                        <div class="portfolio-image">
+                            <i class="fas fa-image"></i>
+                        </div>
+                        <div class="portfolio-overlay">
+                            <h3>CorelDraw Artwork</h3>
+                            <p>Ilustrasi vektor profesional</p>
+                            <a href="#" class="portfolio-link">
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact reveal">
+        <div class="container">
+            <h2 class="section-title">Mari Terhubung</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email Anda" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <h3>Hubungi Saya Melalui</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="social-link">
+                            <i class="fab fa-behance"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Portfolio Saya. Dibuat dengan <i class="fas fa-heart"></i> oleh Saya.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
